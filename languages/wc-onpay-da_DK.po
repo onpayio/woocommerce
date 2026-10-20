@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: OnPay.io for WooCommerce\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-05-15 09:32+0000\n"
-"PO-Revision-Date: 2026-09-24 08:28+0000\n"
+"PO-Revision-Date: 2026-10-20 08:35+0000\n"
 "Language-Team: Danish\n"
 "Language: da_DK\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Last-Translator: \n"
 "X-Generator: Loco https://localise.biz/"
 
-#: woocommerce-onpay.php:949
+#: woocommerce-onpay.php:958
 msgid ""
 "\"Automatic from cart\" will pick taxclass of the higehst value item in the "
 "cart."
@@ -21,56 +21,56 @@ msgstr ""
 "\"Automatisk fra kurv\" vælger momsklassen fra varen med den højeste værdi i "
 "kurven."
 
-#: woocommerce-onpay.php:1262
+#: woocommerce-onpay.php:1277
 msgid "Action"
 msgstr "Handling"
 
-#: woocommerce-onpay.php:949
+#: woocommerce-onpay.php:958
 msgid "Add or edit rates in WooCommerce tax settings."
 msgstr "Tilføj eller rediger moms satster i WooCommerce moms indstillinger."
 
-#: woocommerce-onpay.php:1822
+#: woocommerce-onpay.php:1853
 msgid "American Express/AMEX"
 msgstr "American Express/AMEX"
 
-#: woocommerce-onpay.php:1242 woocommerce-onpay.php:1263
+#: woocommerce-onpay.php:1257 woocommerce-onpay.php:1278
 msgid "Amount"
 msgstr "Beløb"
 
-#: woocommerce-onpay.php:1142
+#: woocommerce-onpay.php:1157
 msgid "Amount automatically refunded on transaction in OnPay."
 msgstr "Beløbet blev automatisk hævet på transaktion i OnPay"
 
-#: woocommerce-onpay.php:1365 woocommerce-onpay.php:1366
+#: woocommerce-onpay.php:1380 woocommerce-onpay.php:1381
 msgid "Amount captured on transaction in OnPay."
 msgstr "Beløbet blev hævet på transaktionen i OnPay"
 
-#: woocommerce-onpay.php:1143 woocommerce-onpay.php:1372
-#: woocommerce-onpay.php:1373
+#: woocommerce-onpay.php:1158 woocommerce-onpay.php:1387
+#: woocommerce-onpay.php:1388
 msgid "Amount refunded on transaction in OnPay."
 msgstr "Beløbet blev refunderet på transaktionen i OnPay"
 
-#: woocommerce-onpay.php:1512
+#: woocommerce-onpay.php:1527
 msgid "An error occured cancelling subscription in OnPay."
 msgstr "Der opstod en fejl under opsigelse af abonnement i OnPay."
 
-#: woocommerce-onpay.php:890 classes/gateway-anyday.php:40
+#: woocommerce-onpay.php:899 classes/gateway-anyday.php:40
 msgid "Anyday"
 msgstr "Anyday"
 
-#: woocommerce-onpay.php:815 classes/gateway-applepay.php:40
+#: woocommerce-onpay.php:824 classes/gateway-applepay.php:40
 msgid "Apple Pay"
 msgstr "Apple Pay"
 
-#: woocommerce-onpay.php:821
+#: woocommerce-onpay.php:830
 msgid "Apple Pay Web"
 msgstr "Apple Pay Web"
 
-#: woocommerce-onpay.php:975
+#: woocommerce-onpay.php:984
 msgid "Are you sure you want to logout from Onpay?"
 msgstr "Er du sikker på at du ønsker at logge ud fra OnPay?"
 
-#: woocommerce-onpay.php:976
+#: woocommerce-onpay.php:985
 msgid "Are you sure you want to refresh gateway ID and secret?"
 msgstr "Er du sikker på at du ønsker at genopfriske gateway ID og secret?"
 
@@ -78,35 +78,39 @@ msgstr "Er du sikker på at du ønsker at genopfriske gateway ID og secret?"
 msgid "Authorized connection to OnPay failed"
 msgstr "Forbindelse til OnPay fejlede under autorisering."
 
-#: woocommerce-onpay.php:1480 woocommerce-onpay.php:1481
+#: woocommerce-onpay.php:1495 woocommerce-onpay.php:1496
 msgid "Authorizing new transaction failed."
 msgstr "Autorisering af en ny betaling fejlede."
 
-#: woocommerce-onpay.php:764
+#: woocommerce-onpay.php:773
 msgid "Automatic cancel"
 msgstr "Automatisk annullering"
 
-#: woocommerce-onpay.php:1115
+#: woocommerce-onpay.php:1130
 msgid "Automatic cancel failed."
 msgstr "Automatisk annullering mislykkedes."
 
-#: woocommerce-onpay.php:765
+#: woocommerce-onpay.php:774
 msgid "Automatic cancel of transactions on status cancelled"
 msgstr "Automatisk annullering af transaktioner ved status annulleret"
 
-#: woocommerce-onpay.php:756
+#: woocommerce-onpay.php:765
 msgid "Automatic capture"
 msgstr "Automatisk hævning"
 
-#: woocommerce-onpay.php:757
+#: woocommerce-onpay.php:1095
+msgid "Automatic capture failed."
+msgstr "Automatisk hævning mislykkedes."
+
+#: woocommerce-onpay.php:766
 msgid "Automatic capture of transactions on status completed"
 msgstr "Automatisk hævning af transaktioner ved gennemført"
 
-#: woocommerce-onpay.php:1782
+#: woocommerce-onpay.php:1813
 msgid "Automatic from cart"
 msgstr "Automatisk fra kurv"
 
-#: woocommerce-onpay.php:1538
+#: woocommerce-onpay.php:1553
 msgid ""
 "Automatic payment retry blocked: Subscription is expired or not linked to "
 "OnPay."
@@ -114,15 +118,15 @@ msgstr ""
 "Automatisk betalingsforsøg blokeret: Abonnementet er udløbet eller ikke "
 "tilknyttet OnPay."
 
-#: woocommerce-onpay.php:1546
+#: woocommerce-onpay.php:1561
 msgid "Automatic payment retry blocked: Subscription is expired."
 msgstr "Automatisk betalingsforsøg blokeret: Abonnementet er udløbet."
 
-#: woocommerce-onpay.php:913
+#: woocommerce-onpay.php:922
 msgid "Automatic payment window language"
 msgstr "Automatisk betalingsvindue sprog"
 
-#: woocommerce-onpay.php:766
+#: woocommerce-onpay.php:775
 msgid ""
 "Automatically cancel transactions in OnPay, when orders are marked with "
 "status cancelled"
@@ -130,7 +134,7 @@ msgstr ""
 "Annullér automatisk transaktioner i OnPay, når ordrer markeres med status "
 "annulleret"
 
-#: woocommerce-onpay.php:758
+#: woocommerce-onpay.php:767
 msgid ""
 "Automatically capture remaining amounts on transactions, when orders are "
 "marked with status completed"
@@ -138,92 +142,100 @@ msgstr ""
 "Automatisk hævning af det resterende beløb på transaktioner, når en ordre "
 "markeres med status gennemført."
 
-#: woocommerce-onpay.php:1319 woocommerce-onpay.php:1329
-#: woocommerce-onpay.php:1338
+#: woocommerce-onpay.php:1334 woocommerce-onpay.php:1344
+#: woocommerce-onpay.php:1353
 msgid "Cancel"
 msgstr "Annuller "
 
-#: woocommerce-onpay.php:1303 woocommerce-onpay.php:1337
+#: woocommerce-onpay.php:1318 woocommerce-onpay.php:1352
 msgid "Cancel transaction"
 msgstr "Annuller transaktion"
 
-#: woocommerce-onpay.php:1290 woocommerce-onpay.php:1318
+#: woocommerce-onpay.php:1305 woocommerce-onpay.php:1333
 msgid "Capture"
 msgstr "Hæv"
 
-#: woocommerce-onpay.php:784
+#: woocommerce-onpay.php:793
 msgid "Card"
 msgstr "Kort"
 
-#: woocommerce-onpay.php:790
+#: woocommerce-onpay.php:799
 msgid "Card logos"
 msgstr "Kort logoer"
 
-#: woocommerce-onpay.php:792
+#: woocommerce-onpay.php:801
 msgid "Card logos shown for the Card payment method."
 msgstr "Kort logoer som vises på kreditkort betalingsmuligheden"
 
-#: woocommerce-onpay.php:1248 classes/surcharge-helper.php:102
+#: woocommerce-onpay.php:1263 classes/surcharge-helper.php:102
 msgid "Card surcharge fee"
 msgstr "Kortgebyr"
 
-#: woocommerce-onpay.php:380 woocommerce-onpay.php:1498
+#: woocommerce-onpay.php:389 woocommerce-onpay.php:1513
 msgid "Card surcharge fee from OnPay added to order"
 msgstr "Kortgebyr fra OnPay tilføjet til ordre"
 
-#: woocommerce-onpay.php:1239
+#: woocommerce-onpay.php:1254
 msgid "Card type"
 msgstr "Kort type"
 
-#: woocommerce-onpay.php:1243
+#: woocommerce-onpay.php:1258
 msgid "Charged"
 msgstr "Hævet"
 
-#: woocommerce-onpay.php:1924
+#: woocommerce-onpay.php:1955
 msgid "Connect your OnPay account"
 msgstr "Forbind din OnPay konto"
 
-#: woocommerce-onpay.php:1430
+#: woocommerce-onpay.php:1718
+msgid "Could not connect your OnPay account. Please try again."
+msgstr "Din OnPay konto kunne ikke forbindes. Prøv venligst igen."
+
+#: woocommerce-onpay.php:1445
 msgid "Could not retrieve subscription from OnPay."
 msgstr "Kunne ikke hente abonnement fra OnPay."
+
+#: woocommerce-onpay.php:364
+msgid "Creating transaction from subscription in OnPay failed: "
+msgstr "Oprettelse af transaktion fra abonnement i OnPay fejlede:"
 
 #: classes/gateway-card.php:40
 msgid "Credit card"
 msgstr "Kreditkort"
 
-#: woocommerce-onpay.php:1801
+#: woocommerce-onpay.php:1832
 msgid "Danish"
 msgstr "Dansk"
 
-#: woocommerce-onpay.php:1823
+#: woocommerce-onpay.php:1854
 msgid "Dankort"
 msgstr "Dankort"
 
-#: woocommerce-onpay.php:1261
+#: woocommerce-onpay.php:1276
 msgid "Date & Time"
 msgstr "Tid og dato"
 
-#: woocommerce-onpay.php:1768
+#: woocommerce-onpay.php:1799
 msgid "Default design"
 msgstr "Standard design"
 
-#: woocommerce-onpay.php:1824
+#: woocommerce-onpay.php:1855
 msgid "Diners"
 msgstr "Diners"
 
-#: woocommerce-onpay.php:1825
+#: woocommerce-onpay.php:1856
 msgid "Discover"
 msgstr "Discover"
 
-#: woocommerce-onpay.php:1802
+#: woocommerce-onpay.php:1833
 msgid "Dutch"
 msgstr "Hollandsk"
 
-#: woocommerce-onpay.php:891
+#: woocommerce-onpay.php:900
 msgid "Enable Anyday as payment method"
 msgstr "Aktivér Anyday som betalingsmulighed"
 
-#: woocommerce-onpay.php:816
+#: woocommerce-onpay.php:825
 msgid ""
 "Enable Apple Pay as payment method (Only shown if customer browser supports "
 "method)"
@@ -231,11 +243,11 @@ msgstr ""
 "Aktivér Apple Pay som betalingsmulighed (Kun vist hvis kundens browser "
 "understøtter metoden)"
 
-#: woocommerce-onpay.php:785
+#: woocommerce-onpay.php:794
 msgid "Enable card as payment method"
 msgstr "Aktivér kort som betalingsmulighed"
 
-#: woocommerce-onpay.php:837
+#: woocommerce-onpay.php:846
 msgid ""
 "Enable Google Pay as payment method (Only shown if customer browser supports "
 "method)"
@@ -243,91 +255,91 @@ msgstr ""
 "Aktivér Google Pay som betalingsmulighed (Kun vist hvis kundens browser "
 "understøtter metoden)"
 
-#: woocommerce-onpay.php:855
+#: woocommerce-onpay.php:864
 msgid "Enable Klarna as payment method"
 msgstr "Aktivér Klarna som betalingsmulighed"
 
-#: woocommerce-onpay.php:807
+#: woocommerce-onpay.php:816
 msgid "Enable MobilePay Online as payment method"
 msgstr "Aktivér MobilePay Online som betalingsmulighed"
 
-#: woocommerce-onpay.php:846
+#: woocommerce-onpay.php:855
 msgid "Enable PayPal as payment method"
 msgstr "Aktivér PayPal som betalingsmulighed"
 
-#: woocommerce-onpay.php:940
+#: woocommerce-onpay.php:949
 msgid "Enable surcharge fees"
 msgstr "Aktiver kortgebyrer"
 
-#: woocommerce-onpay.php:873
+#: woocommerce-onpay.php:882
 msgid "Enable Swish as payment method"
 msgstr "Aktivér Swish som betalingsmulighed"
 
-#: woocommerce-onpay.php:882
+#: woocommerce-onpay.php:891
 msgid "Enable ViaBill as payment method"
 msgstr "Aktivér ViaBill som betalingsmulighed"
 
-#: woocommerce-onpay.php:864
+#: woocommerce-onpay.php:873
 msgid "Enable Vipps as payment method"
 msgstr "Aktivér Vipps som betalingsmulighed"
 
-#: woocommerce-onpay.php:1800
+#: woocommerce-onpay.php:1831
 msgid "English"
 msgstr "Engelsk"
 
-#: woocommerce-onpay.php:1208
+#: woocommerce-onpay.php:1223
 msgid "Error: Unable to retrieve transaction from OnPay"
 msgstr "Fejl: Kunne ikke hente transaktion fra OnPay"
 
-#: woocommerce-onpay.php:1803
+#: woocommerce-onpay.php:1834
 msgid "Faroese"
 msgstr "Færøsk"
 
-#: woocommerce-onpay.php:1303 woocommerce-onpay.php:1337
+#: woocommerce-onpay.php:1318 woocommerce-onpay.php:1352
 msgid "Finish transaction"
 msgstr "Fuldfør transaktion"
 
-#: woocommerce-onpay.php:1926
+#: woocommerce-onpay.php:1957
 msgid "Follow our setup guide"
 msgstr "Følg vores opsætningsguide"
 
-#: woocommerce-onpay.php:1926
+#: woocommerce-onpay.php:1957
 msgid "for step-by-step instructions."
 msgstr "for trinvis vejledning."
 
-#: woocommerce-onpay.php:1826
+#: woocommerce-onpay.php:1857
 msgid "Forbrugsforeningen"
 msgstr "Forbrugsforeningen"
 
-#: woocommerce-onpay.php:1804
+#: woocommerce-onpay.php:1835
 msgid "French"
 msgstr "Fransk"
 
-#: woocommerce-onpay.php:959
+#: woocommerce-onpay.php:968
 msgid "Gateway ID"
 msgstr "Gateway ID"
 
-#: woocommerce-onpay.php:1742
+#: woocommerce-onpay.php:1773
 msgid "Gateway ID and secret was refreshed"
 msgstr "Gateway ID og secret blev genopfrisket"
 
-#: woocommerce-onpay.php:955
+#: woocommerce-onpay.php:964
 msgid "Gateway information"
 msgstr "Gateway information"
 
-#: woocommerce-onpay.php:685
+#: woocommerce-onpay.php:694
 msgid "General settings"
 msgstr "Generelle indstillinger"
 
-#: woocommerce-onpay.php:1805
+#: woocommerce-onpay.php:1836
 msgid "German"
 msgstr "Tysk"
 
-#: woocommerce-onpay.php:1922
+#: woocommerce-onpay.php:1953
 msgid "Get started with OnPay"
 msgstr "Kom i gang med OnPay"
 
-#: woocommerce-onpay.php:836 classes/gateway-googlepay.php:40
+#: woocommerce-onpay.php:845 classes/gateway-googlepay.php:40
 msgid "Google Pay"
 msgstr "Google Pay"
 
@@ -335,15 +347,15 @@ msgstr "Google Pay"
 msgid "https://onpay.io/"
 msgstr "https://onpay.io/"
 
-#: woocommerce-onpay.php:1806
+#: woocommerce-onpay.php:1837
 msgid "Icelandic"
 msgstr "Islandsk"
 
-#: woocommerce-onpay.php:772
+#: woocommerce-onpay.php:781
 msgid "Integrate with refund feature"
 msgstr "Integrér med refunderings-funktion"
 
-#: woocommerce-onpay.php:773
+#: woocommerce-onpay.php:782
 msgid "Integrate with the built in refund feature in WooCommerce"
 msgstr "Integrér med den indbyggede refunderings-funktion i WooCommerce"
 
@@ -351,32 +363,32 @@ msgstr "Integrér med den indbyggede refunderings-funktion i WooCommerce"
 msgid "Invalid data provided. Unable to create OnPay payment"
 msgstr "Ugyldig data. Betaling i OnPay kunne ikke oprettes"
 
-#: woocommerce-onpay.php:1080 woocommerce-onpay.php:1113
-#: woocommerce-onpay.php:1190 woocommerce-onpay.php:1989
+#: woocommerce-onpay.php:1093 woocommerce-onpay.php:1128
+#: woocommerce-onpay.php:1205 woocommerce-onpay.php:2020
 msgid "Invalid OnPay token, please login on settings page"
 msgstr "Ugyldig OnPay token, log ind igen under plugin indstillinger"
 
-#: woocommerce-onpay.php:1266
+#: woocommerce-onpay.php:1281
 msgid "IP"
 msgstr "IP"
 
-#: woocommerce-onpay.php:1807
+#: woocommerce-onpay.php:1838
 msgid "Italian"
 msgstr "Italiensk"
 
-#: woocommerce-onpay.php:1827
+#: woocommerce-onpay.php:1858
 msgid "JCB"
 msgstr "JCB"
 
-#: woocommerce-onpay.php:854 classes/gateway-klarna.php:40
+#: woocommerce-onpay.php:863 classes/gateway-klarna.php:40
 msgid "Klarna"
 msgstr "Klarna"
 
-#: woocommerce-onpay.php:970
+#: woocommerce-onpay.php:979
 msgid "Log out from OnPay"
 msgstr "Log ud fra OnPay"
 
-#: woocommerce-onpay.php:1828
+#: woocommerce-onpay.php:1859
 msgid "Mastercard/Maestro"
 msgstr "Mastercard/Maestro"
 
@@ -384,37 +396,37 @@ msgstr "Mastercard/Maestro"
 msgid "MobilePay"
 msgstr "MobilePay"
 
-#: woocommerce-onpay.php:806
+#: woocommerce-onpay.php:815
 msgid "MobilePay Online"
 msgstr "MobilePay Online"
 
-#: woocommerce-onpay.php:1926
+#: woocommerce-onpay.php:1957
 msgid "Need help?"
 msgstr "Har du brug for hjælp?"
 
-#: woocommerce-onpay.php:633 woocommerce-onpay.php:1071
-#: woocommerce-onpay.php:1104 woocommerce-onpay.php:1180
-#: woocommerce-onpay.php:1982
+#: woocommerce-onpay.php:642 woocommerce-onpay.php:1084
+#: woocommerce-onpay.php:1119 woocommerce-onpay.php:1195
+#: woocommerce-onpay.php:2013
 msgid "No connection to OnPay"
 msgstr "Ingen forbindelse til OnPay"
 
-#: woocommerce-onpay.php:1415 woocommerce-onpay.php:1465
+#: woocommerce-onpay.php:1430 woocommerce-onpay.php:1480
 msgid "No connection to OnPay API."
 msgstr "Ingen forbindelse til OnPay API."
 
-#: woocommerce-onpay.php:1398
+#: woocommerce-onpay.php:1413
 msgid "No OnPay subscription ID found."
 msgstr "Intet OnPay-abonnements-ID fundet."
 
-#: woocommerce-onpay.php:1781
+#: woocommerce-onpay.php:1812
 msgid "No VAT rate"
 msgstr "Ingen moms sats"
 
-#: woocommerce-onpay.php:1808
+#: woocommerce-onpay.php:1839
 msgid "Norwegian"
 msgstr "Norsk"
 
-#: woocommerce-onpay.php:926
+#: woocommerce-onpay.php:935
 #| msgid ""
 #| "Number of seconds the payment window will be available before expiring. "
 #| "Leave empty to use the OnPay default (7 days)."
@@ -425,17 +437,17 @@ msgstr ""
 "Antal minutter betalingsvinduet er tilgængeligt, før det udløber. Lad feltet "
 "stå tomt for at bruge OnPays standard (7 dage)."
 
-#: woocommerce-onpay.php:1426 woocommerce-onpay.php:1476
+#: woocommerce-onpay.php:1441 woocommerce-onpay.php:1491
 msgid "OnPay authorization expired."
 msgstr "OnPay-godkendelse er udløbet."
 
-#: woocommerce-onpay.php:1991
+#: woocommerce-onpay.php:2022
 msgid "OnPay error: "
 msgstr "OnPay fejl:"
 
 #. Author of the plugin
-#: woocommerce-onpay.php:135 woocommerce-onpay.php:625
-#: woocommerce-onpay.php:1165 woocommerce-onpay.php:2057
+#: woocommerce-onpay.php:137 woocommerce-onpay.php:634
+#: woocommerce-onpay.php:1180 woocommerce-onpay.php:2088
 #: classes/abstract-gateway.php:40 classes/abstract-gateway.php:43
 msgid "OnPay.io"
 msgstr "OnPay.io"
@@ -448,16 +460,16 @@ msgstr "OnPay.io til WooCommerce"
 msgid "OnPay.io payment plugin for WooCommerce"
 msgstr "OnPay.io betalings-plugin for WooCommerce"
 
-#: woocommerce-onpay.php:916
+#: woocommerce-onpay.php:925
 msgid "Overrides language chosen above, and instead use frontoffice language"
 msgstr ""
 "Overskriver sproget valgt ovenfor, og bruger frontoffice sproget i stedet"
 
-#: woocommerce-onpay.php:1007
+#: woocommerce-onpay.php:1016
 msgid "Overwrite method description"
 msgstr "Overskriv metode beskrivelse"
 
-#: woocommerce-onpay.php:1003
+#: woocommerce-onpay.php:1012
 msgid ""
 "Overwrite method description with your own text in this field. Leave empty "
 "for the default text."
@@ -465,7 +477,7 @@ msgstr ""
 "Overskriv betalingsmetodens beskrivelse med din egen tekst. Lad feltet stå "
 "blank for at vise standard teksten."
 
-#: woocommerce-onpay.php:686
+#: woocommerce-onpay.php:695
 msgid "Payment methods"
 msgstr "Betalingsmetoder"
 
@@ -509,80 +521,80 @@ msgstr "Betaling Google Pay"
 msgid "Payment using MobilePay"
 msgstr "Betaling med MobilePay"
 
-#: woocommerce-onpay.php:687
+#: woocommerce-onpay.php:696
 msgid "Payment window"
 msgstr "Betalingsvindue"
 
-#: woocommerce-onpay.php:903
+#: woocommerce-onpay.php:912
 msgid "Payment window design"
 msgstr "Betalingsvindue design"
 
-#: woocommerce-onpay.php:919
+#: woocommerce-onpay.php:928
 #| msgid "Payment window expiration (seconds)"
 msgid "Payment window expiration (minutes)"
 msgstr "Udløb for betalingsvindue (minutter)"
 
-#: woocommerce-onpay.php:908
+#: woocommerce-onpay.php:917
 msgid "Payment window language"
 msgstr "Betalingsvindue sprog"
 
-#: woocommerce-onpay.php:845 classes/gateway-paypal.php:40
+#: woocommerce-onpay.php:854 classes/gateway-paypal.php:40
 msgid "PayPal"
 msgstr "PayPal"
 
-#: woocommerce-onpay.php:1200
+#: woocommerce-onpay.php:1215
 msgid "Pending payment"
 msgstr "Afventende betaling"
 
-#: woocommerce-onpay.php:1315
+#: woocommerce-onpay.php:1330
 msgid "Please enter amount to capture"
 msgstr "Indtast beløb der skal hæves"
 
-#: woocommerce-onpay.php:1325
+#: woocommerce-onpay.php:1340
 msgid "Please enter amount to refund"
 msgstr "Indtast beløb der skal refunderes"
 
-#: woocommerce-onpay.php:1809
+#: woocommerce-onpay.php:1840
 msgid "Polish"
 msgstr "Polsk"
 
-#: woocommerce-onpay.php:136
+#: woocommerce-onpay.php:138
 msgid "Receive payments with cards and more through OnPay.io"
 msgstr "Modtag betalinger med kreditkort mm. igennem OnPay.io"
 
-#: woocommerce-onpay.php:970
+#: woocommerce-onpay.php:979
 msgid "Refresh"
 msgstr "Genopfrisk"
 
-#: woocommerce-onpay.php:1328
+#: woocommerce-onpay.php:1343
 msgid "Refund"
 msgstr "Refunder"
 
-#: woocommerce-onpay.php:1297
+#: woocommerce-onpay.php:1312
 msgid "Refund in OnPay"
 msgstr "Refunder i OnPay"
 
-#: woocommerce-onpay.php:1244
+#: woocommerce-onpay.php:1259
 msgid "Refunded"
 msgstr "Refunderet"
 
-#: woocommerce-onpay.php:1264
+#: woocommerce-onpay.php:1279
 msgid "Result"
 msgstr "Resultat"
 
-#: woocommerce-onpay.php:964
+#: woocommerce-onpay.php:973
 msgid "Secret"
 msgstr "Secret"
 
-#: woocommerce-onpay.php:796
+#: woocommerce-onpay.php:805
 msgid "Select logos"
 msgstr "Vælg logoer"
 
-#: woocommerce-onpay.php:2049
+#: woocommerce-onpay.php:2080
 msgid "Settings"
 msgstr "Indstillinger"
 
-#: woocommerce-onpay.php:822
+#: woocommerce-onpay.php:831
 msgid ""
 "Show Apple Pay in all browsers (enable only if Apple Pay Web is enabled on "
 "the gateway and the shop domain is registered with OnPay)"
@@ -590,11 +602,11 @@ msgstr ""
 "Vis Apple Pay i alle browsere (aktivér kun hvis Apple Pay Web er aktiveret "
 "på gatewayen, og shoppens domæne er registreret hos OnPay)"
 
-#: woocommerce-onpay.php:1810
+#: woocommerce-onpay.php:1841
 msgid "Spanish"
 msgstr "Spansk"
 
-#: woocommerce-onpay.php:1923
+#: woocommerce-onpay.php:1954
 msgid ""
 "Start accepting card payments and digital wallets, with transparent fees and "
 "easy setup."
@@ -602,11 +614,11 @@ msgstr ""
 "Begynd at modtage kortbetalinger og digitale wallets med gennemsigtige "
 "priser og nem opsætning."
 
-#: woocommerce-onpay.php:1232
+#: woocommerce-onpay.php:1247
 msgid "Status"
 msgstr "Status"
 
-#: woocommerce-onpay.php:1101
+#: woocommerce-onpay.php:1116
 msgid ""
 "Status changed to cancelled. Transaction was automatically cancelled in "
 "OnPay."
@@ -614,7 +626,7 @@ msgstr ""
 "Status ændret til annulleret. Transaktionen blev automatisk annulleret i "
 "OnPay."
 
-#: woocommerce-onpay.php:1068
+#: woocommerce-onpay.php:1081
 msgid ""
 "Status changed to completed. Amount was automatically captured on "
 "transaction in OnPay."
@@ -622,23 +634,23 @@ msgstr ""
 "Status ændret til gennemført. Beløb blev automatisk hævet på transaktion i "
 "OnPay."
 
-#: woocommerce-onpay.php:329
+#: woocommerce-onpay.php:332
 msgid "Subscription authorized in OnPay."
 msgstr "Abonnement autoriseret i OnPay."
 
-#: woocommerce-onpay.php:1514
+#: woocommerce-onpay.php:1529
 msgid "Subscription cancelled in OnPay."
 msgstr "Abonnement opsagt i OnPay."
 
-#: woocommerce-onpay.php:1448
+#: woocommerce-onpay.php:1463
 msgid "Subscription is no longer active in OnPay."
 msgstr "Abonnementet er ikke længere aktivt i OnPay."
 
-#: woocommerce-onpay.php:1451
+#: woocommerce-onpay.php:1466
 msgid "Subscription no longer active in OnPay."
 msgstr "Abonnement er ikke længere aktiv i OnPay."
 
-#: woocommerce-onpay.php:1479
+#: woocommerce-onpay.php:1494
 #, php-format
 msgid ""
 "Subscription renewal failed: Authorizing new transaction failed. Error: %s"
@@ -646,7 +658,7 @@ msgstr ""
 "Fornyelse af abonnement mislykkedes: Godkendelse af ny transaktion "
 "mislykkedes. Fejl: %s"
 
-#: woocommerce-onpay.php:1429
+#: woocommerce-onpay.php:1444
 #, php-format
 msgid ""
 "Subscription renewal failed: Could not retrieve subscription from OnPay. "
@@ -655,7 +667,7 @@ msgstr ""
 "Fornyelse af abonnement mislykkedes: Kunne ikke hente abonnement fra OnPay. "
 "Fejl: %s"
 
-#: woocommerce-onpay.php:1464
+#: woocommerce-onpay.php:1479
 msgid ""
 "Subscription renewal failed: Lost connection to OnPay API while creating "
 "transaction. Please check your OnPay connection and retry."
@@ -664,7 +676,7 @@ msgstr ""
 "under oprettelse af transaktion. Kontrollér din forbindelse til OnPay, og "
 "prøv igen."
 
-#: woocommerce-onpay.php:1414
+#: woocommerce-onpay.php:1429
 msgid ""
 "Subscription renewal failed: No connection to OnPay API. Please check your "
 "OnPay connection and retry."
@@ -672,7 +684,7 @@ msgstr ""
 "Fornyelse af abonnement mislykkedes: Ingen forbindelse til OnPay API. "
 "Kontrollér din forbindelse til OnPay, og prøv igen."
 
-#: woocommerce-onpay.php:1396
+#: woocommerce-onpay.php:1411
 msgid ""
 "Subscription renewal failed: No OnPay subscription ID found. The "
 "subscription may not be linked to OnPay."
@@ -680,7 +692,7 @@ msgstr ""
 "Fornyelse af abonnement mislykkedes: Intet OnPay-abonnements-ID fundet. "
 "Abonnementet er muligvis ikke knyttet til OnPay."
 
-#: woocommerce-onpay.php:1425 woocommerce-onpay.php:1475
+#: woocommerce-onpay.php:1440 woocommerce-onpay.php:1490
 msgid ""
 "Subscription renewal failed: OnPay authorization has expired or is invalid. "
 "Please reconnect to OnPay and retry."
@@ -688,27 +700,27 @@ msgstr ""
 "Fornyelse af abonnement mislykkedes: OnPay-godkendelsen er udløbet eller "
 "ugyldig. Opret forbindelse til OnPay igen, og prøv igen."
 
-#: woocommerce-onpay.php:421
+#: woocommerce-onpay.php:430
 msgid "Subscription updated with new payment info in OnPay."
 msgstr "Abonnementet blev opdateret med nye betalingsoplysninger i OnPay."
 
-#: woocommerce-onpay.php:688
+#: woocommerce-onpay.php:697
 msgid "Surcharge fees"
 msgstr "Kortgebyrer"
 
-#: woocommerce-onpay.php:1811
+#: woocommerce-onpay.php:1842
 msgid "Swedish"
 msgstr "Svensk"
 
-#: woocommerce-onpay.php:872 classes/gateway-swish.php:40
+#: woocommerce-onpay.php:881 classes/gateway-swish.php:40
 msgid "Swish"
 msgstr "Swish"
 
-#: woocommerce-onpay.php:929
+#: woocommerce-onpay.php:938
 msgid "Test Mode"
 msgstr "Test-tilstand"
 
-#: woocommerce-onpay.php:1308
+#: woocommerce-onpay.php:1323
 msgid ""
 "The buttons above only affect the transaction in OnPay, and do not update "
 "the order here in WooCommerce."
@@ -716,72 +728,72 @@ msgstr ""
 "Knapperne ovenfor påvirker kun transaktionen i OnPay, og opdaterer ikke "
 "ordren her i WooCommerce"
 
-#: woocommerce-onpay.php:236 woocommerce-onpay.php:254
-#: woocommerce-onpay.php:491 woocommerce-onpay.php:575
+#: woocommerce-onpay.php:238 woocommerce-onpay.php:256
+#: woocommerce-onpay.php:500 woocommerce-onpay.php:584
 msgid "The payment failed. Please try again."
 msgstr "Betalingen blev ikke gennemført. Prøv venligst igen."
 
-#: woocommerce-onpay.php:1223
+#: woocommerce-onpay.php:1238
 msgid "This transaction was performed in testmode."
 msgstr "Denne transaktion blev gennemført i test-tilstand"
 
-#: woocommerce-onpay.php:395 woocommerce-onpay.php:1488
+#: woocommerce-onpay.php:404 woocommerce-onpay.php:1503
 msgid "Transaction authorized in OnPay. Remember to capture amount."
 msgstr "Transaktion autoriseret i Onpay. Husk at hæve beløb."
 
-#: woocommerce-onpay.php:1230
+#: woocommerce-onpay.php:1245
 msgid "Transaction details"
 msgstr "Transaktion detaljer"
 
-#: woocommerce-onpay.php:1377 woocommerce-onpay.php:1378
+#: woocommerce-onpay.php:1392 woocommerce-onpay.php:1393
 msgid "Transaction finished/cancelled in OnPay."
 msgstr "Transaktion afsluttet/annulleret i OnPay"
 
-#: woocommerce-onpay.php:1259
+#: woocommerce-onpay.php:1274
 msgid "Transaction history"
 msgstr "Transaktion historik"
 
-#: woocommerce-onpay.php:1241
+#: woocommerce-onpay.php:1256
 msgid "Transaction number"
 msgstr "Transaktionsnummer"
 
-#: woocommerce-onpay.php:1145
+#: woocommerce-onpay.php:1160
 msgid "Unable to automatically refund on transaction in OnPay."
 msgstr "En fejl opstod under automatisk refundering på transaktion i OnPay."
 
-#: woocommerce-onpay.php:1146
+#: woocommerce-onpay.php:1161
 msgid "Unable to refund on transaction in OnPay."
 msgstr "En fejl opstod under hævning af transaktion i OnPay."
 
-#: woocommerce-onpay.php:1829
+#: woocommerce-onpay.php:1860
 msgid "UnionPay"
 msgstr "UnionPay"
 
-#: woocommerce-onpay.php:1265
+#: woocommerce-onpay.php:1280
 msgid "User"
 msgstr "Bruger"
 
-#: woocommerce-onpay.php:946
+#: woocommerce-onpay.php:955
 msgid "VAT rate for surcharge fees"
 msgstr "Moms rate for kortgebyrer"
 
-#: woocommerce-onpay.php:881 classes/gateway-viabill.php:40
+#: woocommerce-onpay.php:890 classes/gateway-viabill.php:40
 msgid "ViaBill"
 msgstr "ViaBill"
 
-#: woocommerce-onpay.php:1252
+#: woocommerce-onpay.php:1267
 msgid "View transaction in OnPay"
 msgstr "Se betaling i OnPay"
 
-#: woocommerce-onpay.php:863 classes/gateway-vipps.php:40
+#: woocommerce-onpay.php:872 classes/gateway-vipps.php:40
 msgid "Vipps"
 msgstr "Vipps"
 
-#: woocommerce-onpay.php:1830
+#: woocommerce-onpay.php:1861
 msgid "Visa/VPay/Visa Electron "
 msgstr "Visa/VPay/Visa Electron"
 
-#: woocommerce-onpay.php:825
+#: woocommerce-onpay.php:834
 msgid ""
 "When enabled, the browser support probe is skipped and Apple Pay is offered "
 "as a payment method in every browser. Requires that the gateway has Apple "
@@ -795,7 +807,7 @@ msgstr ""
 "Apple Pay Web. Hvis dette ikke er konfigureret, vil kunder i andre browsere "
 "end Safari kunne se Apple Pay, men ikke gennemføre betalingen."
 
-#: woocommerce-onpay.php:1335
+#: woocommerce-onpay.php:1350
 msgid ""
 "When finishing or cancelling a transaction, no further capturing of amount "
 "will be possible on transaction."
