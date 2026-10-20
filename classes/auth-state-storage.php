@@ -27,7 +27,7 @@
  * Persists the short-lived OAuth CSRF `state` and PKCE `code_verifier` across
  * the redirect from OnPay's authorize URL back to the plugin's callback.
  *
- * Uses WordPress transients with a 15-minute TTL.
+ * Uses WordPress options with a 15-minute expiry stored alongside the value.
  */
 class wc_onpay_auth_state_storage implements \OnPay\AuthStateStorageInterface {
     const TTL_SECONDS = 900; // 15 minutes; the OAuth code exchange has to happen in this window.
@@ -35,25 +35,35 @@ class wc_onpay_auth_state_storage implements \OnPay\AuthStateStorageInterface {
     const VERIFIER_KEY = 'onpay_oauth_verifier';
 
     public function saveState(string $state): void {
-        set_transient(self::STATE_KEY, $state, self::TTL_SECONDS);
+        $this->set(self::STATE_KEY, $state);
     }
 
     public function getState(): ?string {
-        $value = get_transient(self::STATE_KEY);
-        return is_string($value) && '' !== $value ? $value : null;
+        return $this->get(self::STATE_KEY);
     }
 
     public function saveCodeVerifier(string $codeVerifier): void {
-        set_transient(self::VERIFIER_KEY, $codeVerifier, self::TTL_SECONDS);
+        $this->set(self::VERIFIER_KEY, $codeVerifier);
     }
 
     public function getCodeVerifier(): ?string {
-        $value = get_transient(self::VERIFIER_KEY);
-        return is_string($value) && '' !== $value ? $value : null;
+        return $this->get(self::VERIFIER_KEY);
     }
 
     public function clear(): void {
-        delete_transient(self::STATE_KEY);
-        delete_transient(self::VERIFIER_KEY);
+        delete_option(self::STATE_KEY);
+        delete_option(self::VERIFIER_KEY);
+    }
+
+    private function set(string $key, string $value): void {
+        update_option($key, ['value' => $value, 'expires' => time() + self::TTL_SECONDS], false);
+    }
+
+    private function get(string $key): ?string {
+        $data = get_option($key);
+        if (!is_array($data) || ($data['expires'] ?? 0) <= time()) {
+            return null;
+        }
+        return is_string($data['value'] ?? null) && '' !== $data['value'] ? $data['value'] : null;
     }
 }

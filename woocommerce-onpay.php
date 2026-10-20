@@ -1707,7 +1707,16 @@ function init_onpay() {
                 // We're not authorized with the API, and we have a 'code' value at hand.
                 // Let's authorize, and save the gatewayID and secret accordingly.
                 $state = wc_onpay_query_helper::get_query_value('state');
-                $onpayApi->finishAuthorize($code, is_string($state) && $state !== '' ? $state : null);
+                try {
+                    $onpayApi->finishAuthorize($code, is_string($state) && $state !== '' ? $state : null);
+                } catch (OnPay\API\Exception\TokenException | OnPay\API\Exception\ConnectionException $exception) {
+                    wc_onpay_logger_helper::logTokenProblem('Exception during OAuth callback', [
+                        'exception_message' => $exception->getMessage(),
+                        'exception_code' => $exception->getCode(),
+                        'location' => 'handle_oauth_callback'
+                    ]);
+                    $this->addAdminNotice(__('Could not connect your OnPay account. Please try again.', 'wc-onpay'), 'error');
+                }
                 if ($onpayApi->isAuthorized()) {
                     $this->update_option(self::SETTING_ONPAY_GATEWAY_ID, $onpayApi->gateway()->getInformation()->gatewayId);
                     $this->update_option(self::SETTING_ONPAY_SECRET, $onpayApi->gateway()->getPaymentWindowIntegrationSettings()->secret);
