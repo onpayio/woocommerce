@@ -171,9 +171,13 @@ function init_onpay() {
             add_action('woocommerce_rest_checkout_process_payment_with_context', [$this, 'processPaymentWithContext'], 5, 2);
             add_filter('woocommerce_store_api_checkout_update_order_from_request', [$this, 'logCheckoutUpdate'], 1, 2);
             add_action('woocommerce_scheduled_subscription_payment_onpay_card', [$this, 'subscriptionPayment'], 1, 2);
+            add_action('woocommerce_scheduled_subscription_payment_onpay_applepay', [$this, 'subscriptionPayment'], 1, 2);
+            add_action('woocommerce_scheduled_subscription_payment_onpay_googlepay', [$this, 'subscriptionPayment'], 1, 2);
             add_action('woocommerce_order_status_completed', [$this, 'orderStatusCompleteEvent']);
             add_action('woocommerce_order_status_cancelled', [$this, 'orderStatusCancelledEvent']);
             add_action('woocommerce_subscription_cancelled_onpay_card', [$this, 'subscriptionCancellation']);
+            add_action('woocommerce_subscription_cancelled_onpay_applepay', [$this, 'subscriptionCancellation']);
+            add_action('woocommerce_subscription_cancelled_onpay_googlepay', [$this, 'subscriptionCancellation']);
             add_action('woocommerce_order_refunded', [$this, 'refundEvent'], 10, 2);
             add_action('woocommerce_process_shop_order_meta', [$this, 'handle_order_meta_box']);
             add_action('add_meta_boxes', [$this, 'meta_boxes']);

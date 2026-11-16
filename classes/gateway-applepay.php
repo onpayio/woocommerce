@@ -41,6 +41,16 @@ class wc_onpay_gateway_applepay extends wc_onpay_gateway_abstract {
         $this->method_description = __('Payment using Apple Pay', 'wc-onpay');
         $this->description = $this->getDescriptionString();
         $this->has_fields = false;
+        $this->supports = [
+            'products',
+            'subscriptions',
+            'subscription_cancellation',
+            'subscription_amount_changes',
+            'subscription_date_changes',
+            'subscription_suspension',
+            'subscription_reactivation',
+            'subscription_payment_method_change_customer',
+        ];
         $this->icon = plugin_dir_url(__DIR__) . 'assets/img/apple-pay.svg';
         $this->title = $this->getMethodTitle();
 
