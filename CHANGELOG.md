@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix OAuth state mismatch error when connecting OnPay account on sites with an external object cache
 - Add WooCommerce Subscriptions support for Apple Pay and Google Pay
 - Fix security issue where payment callbacks were accepted while the store was not connected to OnPay
+- Fix custom ViaBill description not being shown at checkout
 
 ## [1.0.54] - 2026-10-06
 - Add php version to platform string
