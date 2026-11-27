@@ -292,11 +292,17 @@ function init_onpay() {
          * Method used for callbacks from OnPay. Validates orders using OnPay as method.
          */
         public function callback() {
+            // Reject callbacks when no secret is configured
+            $secret = trim((string) $this->get_option(self::SETTING_ONPAY_SECRET));
+            if ('' === $secret) {
+                $this->json_response('Gateway not configured', true, 400);
+            }
+
             $orderHelper = new wc_onpay_order_helper();
 
             // Validate query parameters from OnPay
             $paymentWindow = new \OnPay\API\PaymentWindow();
-            $paymentWindow->setSecret($this->get_option(self::SETTING_ONPAY_SECRET));
+            $paymentWindow->setSecret($secret);
 
             // Get query values from callback
             $onpayNumber = wc_onpay_query_helper::get_query_value('onpay_number');
@@ -327,7 +333,7 @@ function init_onpay() {
 
             // Only process the callback if the order is still awaiting payment: new orders are
             // 'pending', renewal orders being retried via pay-for-order are 'failed'.
-            if ($order->has_status(['pending', 'failed'])) {
+            if ($order->has_status(['pending', 'failed']) && $this->isOnPayMethod($order->get_payment_method())) {
                 // If we're dealing with a subscription
                 if ($onpayType === 'subscription') {
                     // Write subscription id to subscription order and save it. This is the created subscription
