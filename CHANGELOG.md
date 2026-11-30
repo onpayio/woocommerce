@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+- Update PHP SDK to 2.0.1
+- Add recurring terms to OnPay subscription payments
 
 ## [1.0.55] - 2026-11-30
 - Fix OAuth state mismatch error when connecting OnPay account on sites with an external object cache

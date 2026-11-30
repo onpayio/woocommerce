@@ -153,6 +153,12 @@ abstract class wc_onpay_gateway_abstract extends WC_Payment_Gateway {
                 // displays the amount. The callback from OnPay will include the created transaction.
                 $paymentWindow->setSubscriptionWithTransaction(true);
             }
+
+            $recurring = $this->getRecurringTerms($order, $isoCurrency->exp);
+            if (null !== $recurring) {
+                $paymentWindow->setRecurringIntervalDays($recurring['interval_days']);
+                $paymentWindow->setRecurringAmount($recurring['amount']);
+            }
             
         } else {
             $paymentWindow->setType("transaction");
@@ -329,6 +335,35 @@ abstract class wc_onpay_gateway_abstract extends WC_Payment_Gateway {
         // Enable testmode
         $paymentWindow->setTestModeEnabled($this->get_option(WC_OnPay::SETTING_ONPAY_TESTMODE) === 'yes');
         return $paymentWindow;
+    }
+
+    /**
+     * @param WC_Order $order
+     * @param int $currencyExp
+     * @return array{interval_days: int, amount: int}|null
+     */
+    protected function getRecurringTerms($order, $currencyExp) {
+        if (!function_exists('wcs_get_subscriptions_for_order')) {
+            return null;
+        }
+
+        if (wcs_is_subscription($order->get_id())) {
+            $subscription = wcs_get_subscription($order->get_id());
+        } else {
+            $subscriptions = wcs_get_subscriptions_for_order($order, ['order_type' => 'any']);
+            $subscription = reset($subscriptions);
+        }
+
+        $periodDays = ['day' => 1, 'week' => 7, 'month' => 30, 'year' => 365];
+        if (!$subscription instanceof WC_Subscription || !array_key_exists($subscription->get_billing_period(), $periodDays)) {
+            return null;
+        }
+
+        $intervalDays = $periodDays[$subscription->get_billing_period()] * max(1, intval($subscription->get_billing_interval()));
+        return [
+            'interval_days' => min(365, $intervalDays),
+            'amount' => intval(number_format($subscription->get_total(), $currencyExp, '', '')),
+        ];
     }
 
     public function getMethodLogos() {
