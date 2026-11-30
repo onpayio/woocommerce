@@ -2,9 +2,9 @@
 Contributors: onpayio
 Tags: onpay, gateway, payment, payment gateway, woocommerce, psp
 Requires at least: 6.7
-Tested up to: 7.1.2
+Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.54
+Stable tag: 1.0.55
 License: MIT
 License URI: https://mit-license.org/
 
@@ -33,6 +33,12 @@ Don't  have an OnPay account yet? Order one through <a href="https://dandomain.d
 2. WooCommerce >= 8.2
 
 == Changelog ==
+
+= [1.0.55] =
+Fix OAuth state mismatch error when connecting OnPay account on sites with an external object cache
+Add WooCommerce Subscriptions support for Apple Pay and Google Pay
+Fix security issue where payment callbacks were accepted while the store was not connected to OnPay
+Fix custom ViaBill description not being shown at checkout
 
 = [1.0.54] =
 Add php version to platform string
