@@ -4,7 +4,7 @@ Tags: onpay, gateway, payment, payment gateway, woocommerce, psp
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.55
+Stable tag: 1.0.56
 License: MIT
 License URI: https://mit-license.org/
 
@@ -33,6 +33,10 @@ Don't  have an OnPay account yet? Order one through <a href="https://dandomain.d
 2. WooCommerce >= 8.2
 
 == Changelog ==
+
+= [1.0.56] =
+Update PHP SDK to 2.0.1
+Add recurring terms to OnPay subscription payments
 
 = [1.0.55] =
 Fix OAuth state mismatch error when connecting OnPay account on sites with an external object cache
